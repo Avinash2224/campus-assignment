@@ -1,0 +1,29 @@
+.toast{
+    display: none;
+}
+.addContainer {
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+    padding: 2rem 1.5rem;
+    margin-bottom: 2rem;
+}
+label {
+    font-weight: 500;
+    margin-bottom: 0.25rem;
+    display: block;
+}
+input[type="text"], textarea, select {
+    margin-top: 0.25rem;
+    margin-bottom: 0.5rem;
+}
+input[type="checkbox"] {
+    accent-color: #2563eb;
+}
+button[type="submit"] {
+    transition: background 0.2s;
+}
+button[type="submit"]:hover {
+    background: #2563eb;
+    opacity: 0.9;
+}
